@@ -32,7 +32,7 @@ In order to reproduce distribution of silhouette coefficients when using Aligon 
 ### Reproduce figure 3
 In order to reproduce the plots for comparison between three similarity metrics (Aligon, Aouiche, Makiyama) on three datasets (IIT Bombay, UB Exam and PocketData-Google+ datasets) with and without regularization as shown in Figure 3 of the paper, users can use the file *script_figure_3.R*. 
 
-This script requires an input file *result.csv* in *data* folder. The numbers in *result.csv* can be manually filled by running the following commands in R:
+This script requires an input file *result.csv* in *data* folder. We have filled all the numbers for this file. For reproducibility, the numbers in *result.csv* can be manually filled by running the following commands in R:
 
     # load two files evaluation.R and utils.R
     source(file = "./evaluation.R")
@@ -59,6 +59,6 @@ When the input file is ready, running *script_figure_3.R* file will produce the 
 ### Reproduce figure 4
 In order to reproduce the plots for comparing the effect of different modules in regularization as shown in Figure 4 of the paper, users can use the file *script_figure_4.R*. 
 
-This script requires an input file *modules.csv* in *data* folder. The numbers in this file can be manually filled by computing average silhouette coefficients, BetaCV and Dunn Index for each module in regularization.
+This script requires an input file *modules.csv* in *data* folder. We have filled all the numbers in this file. For reproducibility, the numbers in this file can be manually filled by computing average silhouette coefficients, BetaCV and Dunn Index for each module in regularization.
 
 When the input file is ready, running this *script_figure_4.R* will produce the corresponding figure in folder *figure*.
