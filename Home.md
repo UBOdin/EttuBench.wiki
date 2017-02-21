@@ -13,6 +13,7 @@ In order to reproduce distribution of silhouette coefficients when using Aligon 
 
 ### Reproduce figure 3
 In order to reproduce the plots for comparison between three similarity metrics (Aligon, Aouiche, Makiyama) on three datasets (IIT Bombay, UB Exam and PocketData-Google+ datasets) with and without regularization as shown in Figure 3 of the paper, users can use the file *script_figure_3.R*. This script requires an input file *result.csv* in *data* folder. The number in *result.csv* can be filled in by running the following commands in R:
+
     # load two files evaluation.R and utils.R
     source(file = "./evaluation.R")
     source(file = "./utils.R")
@@ -21,11 +22,11 @@ In order to reproduce the plots for comparison between three similarity metrics 
     library(cluster)
     library(factoextra)
     library(RColorBrewer)
-    
+    # read data file
     dataset <- read.csv(file = "./data/bombay_queries.csv", header = TRUE, sep = "\t")
-    
-    distMat <- readDistMat("./data/bombay_aligon.csv")
-    
+    # read distance matrix
+    distMat <- readDistMat("./data/bombay_aligon.csv") 
+    # print different clustering validation measures
     print(avgSilhoette(distMat, dataset$label))
     print(BetaCV(distMat, dataset$label))
     print(DunnIndex(distMat, dataset$label))
