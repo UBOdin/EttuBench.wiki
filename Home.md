@@ -22,17 +22,19 @@ In order to reproduce the plots for comparison between three similarity metrics 
     library(cluster)
     library(factoextra)
     library(RColorBrewer)
+    
     # read data file
     dataset <- read.csv(file = "./data/bombay_queries.csv", header = TRUE, sep = "\t")
+    
     # read distance matrix
     distMat <- readDistMat("./data/bombay_aligon.csv") 
+    
     # print different clustering validation measures
     print(avgSilhoette(distMat, dataset$label))
     print(BetaCV(distMat, dataset$label))
     print(DunnIndex(distMat, dataset$label))
 
-
-Running this script file will produce the corresponding figures in folder *figure*.
+When the input file is ready, running 'script_figure_3.R' file will produce the corresponding figures in folder *figure*.
 
 ### Reproduce figure 4
 In order to reproduce the plots for comparing the effect of different modules in regularization as shown in Figure 4 of the paper, users can use the file *script_figure_4.R*. Running this script file will produce the corresponding figures in folder *figure*.
