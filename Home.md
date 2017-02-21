@@ -11,8 +11,15 @@ This repository is used to store all the code and data we use to produce experim
 - script_figure_4.R: produce Figure 4 as shown in the paper.
 
 ## Organization of *data* folder
-There are three datasets that are used in all experiments including: IIT Bombay (bombay), UB Exam (ub) and PocketData-Google+ (googleplus) datasets. The queries with corresponding labels in three datasets are stored in 3 files **[data_set]_queries.csv**.
+There are three datasets that are used in all experiments including: IIT Bombay (bombay), UB Exam (ub) and PocketData-Google+ (googleplus) datasets. The queries with corresponding labels in each dataset is stored in the file **[data_set]_queries.csv**.
 
+There are three different SQL query similarity metrics that are used in all experiments including: Aligon (aligon), Aouiche (aouiche), Makiyama (Makiyama). 
+
+The pairwise distance matrix between queries in a dataset using a particular similarity metric without regularization step is stored in the file **[dataset]_[similarity_metric].csv**. For instance, the distance matrix for PocketData-Google+ dataset with Makiyama similarity metric without regularization is stored in the file *googleplus_makiyama.csv*.
+
+When regularization is used, the pairwise distance matrix is stored in the file **[dataset]_[similarity_metric]_regularization.csv**. For example, the distance matrix for UB Exam dataset with Aoiuche similarity metric with regularization is stored in the file *ub_aouiche_regularization.csv*.
+
+In order to evaluate different modules in regularization step, we consider 4 different modules: Naming (denote as 1), Expression Standardization (2), FROM-nested Subquery (3) and UNION Pull-out (4). The pairwise distance matrix when each module is applied individually is stored in the file **[dataset]_[similarity_metric]_regularization_[module_number].csv**. For example, the distance matrix for IIT Bombay dataset with Aligon similariy metric when Naming module in regularization step is used is stored in the file *bombay_aligon_regularization_1.csv*.
 
 ## Reproducing experimental results
 ### Reproduce figure 2
