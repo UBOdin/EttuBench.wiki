@@ -21,6 +21,10 @@ When regularization is used, the pairwise distance matrix is stored in the file 
 
 In order to evaluate different modules in regularization step, we consider 4 different modules: Naming (denote as 1), Expression Standardization (2), FROM-nested Subquery (3) and UNION Pull-out (4). The pairwise distance matrix when each module is applied individually is stored in the file **[dataset]_[similarity_metric]_regularization_[module_number].csv**. For example, the distance matrix for IIT Bombay dataset with Aligon similariy metric when Naming module in regularization step is used is stored in the file *bombay_aligon_regularization_1.csv*.
 
+**result.csv** contains all the numbers that are needed to produce Figure 3 in the paper.
+
+**modules.csv** contains all the number that are needed to produce Figure 4 in the paper.
+
 ## Reproducing experimental results
 ### Reproduce figure 2
 In order to reproduce distribution of silhouette coefficients when using Aligon similarity without regularization and when regularization is applied as shown in Figure 2 of the paper, users can open the file *script_figure_2.R*. Running this script file will produce the silhouette plots in folder *figure*.
