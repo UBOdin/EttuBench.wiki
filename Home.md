@@ -6,6 +6,9 @@ This repository is used to store all the code and data we use to produce experim
 - figure folder: This folder is used to store all the output figures from experiments
 - evaluation.R: contains implementation of 3 clustering validation measures including (average silhouette coefficients, Dunn Index, BetaCV). It also contains function to provide plot for distribution of silhouette coefficients.
 - utils.R: other supporting functions such as reading distance matrix.
+- script_figure_2.R: produce Figure 2 as shown in the paper.
+- script_figure_3.R: produce Figure 3 as shown in the paper.
+- script_figure_4.R: produce Figure 4 as shown in the paper.
 
 ## Reproducing experimental results
 ### Reproduce figure 2
