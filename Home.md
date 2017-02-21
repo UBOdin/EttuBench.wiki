@@ -10,6 +10,9 @@ This repository is used to store all the code and data we use to produce experim
 - script_figure_3.R: produce Figure 3 as shown in the paper.
 - script_figure_4.R: produce Figure 4 as shown in the paper.
 
+## Data files in *data* folder
+- 
+
 ## Reproducing experimental results
 ### Reproduce figure 2
 In order to reproduce distribution of silhouette coefficients when using Aligon similarity without regularization and when regularization is applied as shown in Figure 2 of the paper, users can open the file *script_figure_2.R*. Running this script file will produce the silhouette plots in folder *figure*.
