@@ -37,4 +37,4 @@ In order to reproduce the plots for comparison between three similarity metrics 
 When the input file is ready, running 'script_figure_3.R' file will produce the corresponding figures in folder *figure*.
 
 ### Reproduce figure 4
-In order to reproduce the plots for comparing the effect of different modules in regularization as shown in Figure 4 of the paper, users can use the file *script_figure_4.R*. Running this script file will produce the corresponding figures in folder *figure*.
+In order to reproduce the plots for comparing the effect of different modules in regularization as shown in Figure 4 of the paper, users can use the file *script_figure_4.R*. This script requires an input file *modules.csv* in *data* folder. Running this script will produce the corresponding figure in folder *figure*.
